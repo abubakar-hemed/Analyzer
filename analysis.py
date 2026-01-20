@@ -239,7 +239,7 @@ def analysis(path, pathListView_1):
         panel_all_checks.add(run_checks_butoon)
         #hvl_cascade
 
-        truvada_checks_butoon = Button(panel_all_checks, text="Expost", command=hvl_cascade)
+        truvada_checks_butoon = Button(panel_all_checks, text="Export", command=hvl_cascade)
         panel_all_checks.add(truvada_checks_butoon)
         truvada_checks_upload = Button(panel_all_checks, text="Upload TAS PrEP Report", command=prep_report_TAS)
         panel_all_checks.add(truvada_checks_upload)
